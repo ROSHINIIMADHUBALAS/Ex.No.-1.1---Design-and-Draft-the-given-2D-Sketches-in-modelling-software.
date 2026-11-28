@@ -109,6 +109,7 @@ To create a fully constrained 2D sketch and 3D model of the given mechanical com
 <img width="827" height="752" alt="Screenshot 2026-10-08 140045" src="https://github.com/user-attachments/assets/17028600-c699-4263-9b17-238b9c104fac" />
 
 
+
 <img width="767" height="615" alt="Screenshot 2026-10-08 095623" src="https://github.com/user-attachments/assets/5a00cbcb-8cfe-45ca-a10f-3d1efd089867" />
 
 
