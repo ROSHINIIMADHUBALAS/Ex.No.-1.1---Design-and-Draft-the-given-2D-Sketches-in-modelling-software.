@@ -43,7 +43,7 @@ To create a fully constrained 2D sketch and 3D model of the given mechanical com
   - Draw a circle of radius R6 mm (Ø 12 mm) with its center placed on the Ø 40 mm inner circle circumference.
   - Select Create > Circular Pattern, set the R6 mm circle as the object, select the Origin (0,0) as the Center Point, and set Quantity to 6.
   - Use the Trim Tool (T) to remove interior intersecting segments to complete the central cutout profile.
-  - <img width="431" height="552" alt="Screenshot 2026-10-08 143300" src="https://github.com/user-attachments/assets/16272e7a-cf38-4652-8dee-7c317575c8a4" />
+    
 
 
 ### Step 4: Position and Sketch Bosses
@@ -109,6 +109,8 @@ To create a fully constrained 2D sketch and 3D model of the given mechanical com
 <img width="827" height="752" alt="Screenshot 2026-10-08 140045" src="https://github.com/user-attachments/assets/17028600-c699-4263-9b17-238b9c104fac" />
 
 <img width="767" height="615" alt="Screenshot 2026-10-08 095623" src="https://github.com/user-attachments/assets/5a00cbcb-8cfe-45ca-a10f-3d1efd089867" />
+
+
 ROSHINII MADHUBALA S
 26007010
 
