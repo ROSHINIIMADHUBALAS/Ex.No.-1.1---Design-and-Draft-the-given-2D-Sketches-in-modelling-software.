@@ -1,5 +1,5 @@
 # Ex.No.-1.1 – Design and Draft the Given 2D Sketches in Modelling Software
-# Date: 28/11/26
+# Date: 5/10/26
 ```
 ROSHINII MADHUBALA S
 26007010
@@ -106,7 +106,8 @@ To create a fully constrained 2D sketch and 3D model of the given mechanical com
 
 
 ## OUTPUT
-<img width="827" height="752" alt="Screenshot 2026-10-08 140045" src="https://github.com/user-attachments/assets/17028600-c699-4263-9b17-238b9c104fac" />
+<img width="1147" height="785" alt="Screenshot 2026-12-06 000007" src="https://github.com/user-attachments/assets/5de7c242-f3e9-4853-a675-ce4b2c1f23f8" />
+
 
 
 
